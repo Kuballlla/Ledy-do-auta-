@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon LED do auta</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #0f0f0f, #000);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #00f0ff;
+    text-shadow: 0 0 15px #00f0ff;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* PRODUCT BOX */
+.product {
+    max-width: 420px;
+    margin: auto;
+    background: #111;
+    border: 1px solid #00f0ff33;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 0 25px #00f0ff22;
+}
+
+/* obrazek mobilny */
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* opis */
+.product h2 {
+    font-size: 18px;
+}
+
+.product p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+/* BUTTON */
+.btn {
+    display: block;
+    margin-top: 15px;
+    padding: 14px;
+    background: linear-gradient(90deg, #00f0ff, #ff00ff);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 0 15px #00f0ff55;
+    font-size: 16px;
+}
+
+/* EFEKT NA TELEFON */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* DESKTOP LEPSZY WYGLĄD */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 42px;
+    }
+    .product {
+        max-width: 500px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>NEON LED DO AUTA</h1>
+    <p>RGB światła LED z pilotem i 8 trybami świecenia</p>
+</div>
+
+<div class="product">
+
+    <img src="https://img.kwcdn.com/product/fancy/2f47798d655146beab3d6e07866758c5-goods.jpeg" alt="LED neon auto">
+
+    <h2>2x LED Neon RGB USB</h2>
+
+    <p>
+        ✔ 8 trybów świecenia<br>
+        ✔ Pilot sterujący<br>
+        ✔ USB zasilanie<br>
+        ✔ Do auta, moto, roweru
+    </p>
+
+    <a class="btn" href="#">
+        KUP TERAZ
+    </a>
+
+</div>
+
+</body>
+</html>
